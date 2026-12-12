@@ -1,0 +1,5 @@
+node_modules/
+# Dades personals: no s'han de pujar mai a un repositori públic
+finances-data.json
+finances-*.json
+*.xlsx

@@ -1,0 +1,13 @@
+{
+  "name": "finances-app",
+  "version": "5.0.0",
+  "description": "App personal de finances (PWA) sense dependències ni compilació",
+  "private": true,
+  "scripts": {
+    "test": "node tests/run.js",
+    "format": "prettier --single-quote --print-width 110 --write \"js/**/*.js\" css/style.css"
+  },
+  "devDependencies": {
+    "prettier": "^3.10.2"
+  }
+}
